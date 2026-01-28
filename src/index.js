@@ -10,7 +10,7 @@ function getCurrentDateTime() {
 
 // Rota principal (o "endereço" do serviço)
 app.get('/', (req, res) => {
-  res.send('Olá esse eo desafio do Github da Softex.');
+  res.send('Olá esse eo desafio do Github da Softex, repositorio publicado.');
 });
 
 // Rota de Status
